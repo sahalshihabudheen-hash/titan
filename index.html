@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TitanMC | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particles"></canvas>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="gamemodes.html">Gamemodes</a>
+    <a href="kits.html">Kits</a>
+    <a href="team.html">Team</a>
+    <a href="news.html">News</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="container">
+    <h1>Welcome to TitanMC</h1>
+    <div class="counter" id="playerCounter"></div>
+    <button onclick="showIP()">Join Server</button>
+  </div>
+
+  <div id="ipModal" style="display:none;text-align:center;padding:20px;background:rgba(0,0,0,0.9);position:fixed;top:30%;left:50%;transform:translate(-50%,-30%);border-radius:12px;z-index:10;">
+    <h2>Choose Your Platform</h2>
+    <p>🖥️ <b>Java Edition</b><br>🔗 play.titanmc.online</p>
+    <p>📱 <b>Bedrock Edition</b><br>🔗 play.titanmc.online<br>📌 Port: 19132 (Default)</p>
+    <button onclick="document.getElementById('ipModal').style.display='none'">Close</button>
+  </div>
+
+  <footer>⚡ Built by <span>Team Titan</span></footer>
+  <script src="script.js"></script>
+  <script>
+    animateCounter('playerCounter', 400);
+    function showIP(){ document.getElementById('ipModal').style.display='block'; }
+  </script>
+</body>
+</html>
